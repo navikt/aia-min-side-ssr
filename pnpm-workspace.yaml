@@ -3,6 +3,7 @@ allowBuilds:
   sharp: true
 
 overrides:
+  "@astrojs/astro2tsx>@emnapi/runtime": 1.11.3
   brace-expansion@>=4.0.0 <5.0.12: ^5.0.12
   fast-uri@>=3.0.0 <3.1.9: ^3.1.9
   sharp@<0.35.5: ^0.35.5
@@ -10,3 +11,11 @@ overrides:
   undici: ">=7.28.0 <8.0.0"
   undici@>=7.0.0 <7.30.1: ^7.30.1
   yaml: ">=2.8.3"
+
+# astro2tsx (via @astrojs/check) krasjer når @emnapi/core 1.x pares med
+# @emnapi/runtime 2.0.0-beta (dratt inn av rolldown). Gi astro2tsx egen runtime 1.x.
+# Fjern når @astrojs/astro2tsx støtter emnapi 2.x.
+packageExtensions:
+  "@astrojs/astro2tsx":
+    dependencies:
+      "@emnapi/runtime": 1.11.3
