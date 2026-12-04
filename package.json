@@ -49,8 +49,8 @@
     "@types/node": "26.6.6",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitest/browser": "5.1.1",
-    "@vitest/browser-playwright": "5.1.1",
+    "@vitest/browser": "5.1.2",
+    "@vitest/browser-playwright": "5.1.2",
     "hono": "4.13.20",
     "husky": "9.1.7",
     "jsdom": "31.0.1",
@@ -62,7 +62,7 @@
     "storybook": "10.6.9",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "lint-staged": {
     "*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}": [
