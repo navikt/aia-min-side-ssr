@@ -63,6 +63,9 @@ importers:
       '@hono/node-server':
         specifier: 2.1.11
         version: 2.1.11(hono@4.13.20)
+      '@navikt/browserslist-config-public':
+        specifier: 1.0.1
+        version: 1.0.1
       '@storybook/addon-a11y':
         specifier: 10.6.8
         version: 10.6.8(storybook@10.6.8(@types/react@19.3.0)(prettier@3.9.6)(react@19.3.1))
@@ -1074,6 +1077,10 @@ packages:
   '@navikt/arbeidssokerregisteret-utils@4.0.0':
     resolution: {integrity: sha512-dYBGyb4QtdA54OWVtqBwRaCNQsvyNc+YN+vwGhvRtDyQcctymhs/6/xnnM4wJ6FWrybxE9lkIILqCW1c99/VlA==, tarball: https://npm.pkg.github.com/download/@navikt/arbeidssokerregisteret-utils/4.0.0/0e6da3fd86e7015c6b1d366c002ded9a35ae2d74}
     engines: {node: '>=26.13.0'}
+
+  '@navikt/browserslist-config-public@1.0.1':
+    resolution: {integrity: sha512-+2/FDapYJnsIiaMpkIcmDp2FCEBRkyYCDwXer20OcxdePzEX/sUWT5u9pgnNaZX2caPG6dyMO3vGy0xKoaMtMA==, tarball: https://npm.pkg.github.com/download/@navikt/browserslist-config-public/1.0.1/816ff0885a9db807068afaec197a7d8ec194d258}
+    engines: {node: '>=24'}
 
   '@navikt/ds-css@8.23.0':
     resolution: {integrity: sha512-F2mErCyfcKUOXXMF56TVW4OtTzLqIceEO/Y3V3opc8B6jh8TfaK4QD2UysmPPZ+QY6XnWKp93X3dsqyIQNTewg==, tarball: https://npm.pkg.github.com/download/@navikt/ds-css/8.23.0/25c581536d7651058a0d1652a6814b4657761dc0}
@@ -4849,6 +4856,8 @@ snapshots:
   '@navikt/aksel-icons@8.23.0': {}
 
   '@navikt/arbeidssokerregisteret-utils@4.0.0': {}
+
+  '@navikt/browserslist-config-public@1.0.1': {}
 
   '@navikt/ds-css@8.23.0': {}
 

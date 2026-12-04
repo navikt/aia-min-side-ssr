@@ -16,6 +16,7 @@ updates:
         patterns:
           - "@navikt/aksel-*"
           - "@navikt/ds-*"
+          - "@navikt/browserslist-config-public"
       storybook:
         patterns:
           - "storybook"

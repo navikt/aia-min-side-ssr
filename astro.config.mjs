@@ -2,6 +2,7 @@ import node from '@astrojs/node';
 import react from '@astrojs/react';
 import { defineConfig, envField } from 'astro/config';
 import prefixer from 'postcss-prefix-selector';
+import navBrowserTargets from '@navikt/browserslist-config-public/astro';
 
 // https://astro.build/config
 export default defineConfig({
@@ -22,6 +23,7 @@ export default defineConfig({
     },
   },
   integrations: [
+    navBrowserTargets(),
     react(),
     {
       name: 'importmap-externals',
