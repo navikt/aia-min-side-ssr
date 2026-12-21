@@ -25,14 +25,14 @@
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/node": "11.1.14",
-    "@astrojs/react": "7.1.9",
+    "@astrojs/node": "11.2.0",
+    "@astrojs/react": "7.1.10",
     "@navikt/aksel-icons": "8.23.2",
     "@navikt/arbeidssokerregisteret-utils": "4.0.0",
     "@navikt/ds-css": "8.23.2",
     "@navikt/ds-react": "8.23.2",
     "@navikt/oasis": "4.2.3",
-    "astro": "7.4.13",
+    "astro": "7.5.1",
     "pino": "10.4.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
