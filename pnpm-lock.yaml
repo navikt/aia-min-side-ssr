@@ -121,8 +121,8 @@ importers:
         specifier: 8.5.34
         version: 8.5.34
       postcss-prefix-selector:
-        specifier: 2.2.1
-        version: 2.2.1(postcss@8.5.34)
+        specifier: 2.3.0
+        version: 2.3.0(postcss@8.5.34)
       storybook:
         specifier: 10.6.9
         version: 10.6.9(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
@@ -3176,8 +3176,9 @@ packages:
     resolution: {integrity: sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow==}
     engines: {node: '>=14.19.0'}
 
-  postcss-prefix-selector@2.2.1:
-    resolution: {integrity: sha512-oMvY0GLVjg6b/N09B4h/xWYczc+LsX1O+laIpXDBbP6tZll+Cj5kXxdI0IZ23NOQ+XIko8VDsCFj+bhgYsmP8g==}
+  postcss-prefix-selector@2.3.0:
+    resolution: {integrity: sha512-w7fJwIUdbhVvL+DB0clgc4JQtVp1neVO2uqNvx0Uslhz8t8vhIBJKjtvg3oZC67nqkOiZXtKMLSokJ28KUiT6Q==}
+    engines: {node: ^10 || ^12 || >=14}
     peerDependencies:
       postcss: ^8.0.0
 
@@ -6721,7 +6722,7 @@ snapshots:
 
   pngjs@7.0.0: {}
 
-  postcss-prefix-selector@2.2.1(postcss@8.5.34):
+  postcss-prefix-selector@2.3.0(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
 
